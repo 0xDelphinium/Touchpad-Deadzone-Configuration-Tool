@@ -64,7 +64,7 @@ User physical dimension preferences are persisted locally per user under `%Local
 
 ## Dev note
 
-This tool is almost completely vibe-coded (using agy) because i kept touching the top edges of my touchpad with my thumb XD. 
+This tool is my first ever public project (i think) and it is almost completely vibe-coded (using agy) because i kept touching the top edges of my touchpad with my thumb XD. 
 
 ## Contributing & Feedback
 
