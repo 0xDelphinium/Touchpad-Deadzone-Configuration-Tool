@@ -1,6 +1,8 @@
 # Touchpad Deadzone Configuration Tool
 
-A lightweight Windows desktop utility (C# / WPF on .NET 8) for cropping the active area of a **Windows Precision Touchpad** with an interactive OpenTabletDriver-style preview.
+<img width="64" height="64" alt="ico256" src="https://github.com/user-attachments/assets/34f9e876-72e5-46b5-a0b6-bd9dd0c8d090" />
+
+### A lightweight Windows desktop utility (C# / WPF on .NET 8) for cropping the active area of a **Windows Precision Touchpad** with an interactive OpenTabletDriver-style preview.
 
 ## Features
 
@@ -15,6 +17,8 @@ A lightweight Windows desktop utility (C# / WPF on .NET 8) for cropping the acti
   - Writes DWORDs to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\PrecisionTouchPad` (with `requireAdministrator` manifest).
   - Enumerates active `HIDClass` devices via Windows SetupAPI and runs `pnputil /restart-device` silently so changes take effect immediately without a reboot when supported (falling back to a reboot reminder otherwise).
 - **Fallbacks & Reset**: Includes **Reset to Default** (deletes `SuperCurtain*` values), **Copy PowerShell Command**, and **Export .reg**.
+
+<img width="801" height="566" alt="image" src="https://github.com/user-attachments/assets/ae4be66b-c188-4c29-9732-141a7d32aa82" />
 
 ## Requirements
 
