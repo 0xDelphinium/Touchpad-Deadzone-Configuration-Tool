@@ -56,3 +56,12 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\PrecisionTouchPad
 | `SuperCurtainBottom` | Himetric (`1000 = 1 cm`) | Disabled strip from bottom edge |
 
 User physical dimension preferences are persisted locally per user under `%LocalAppData%\PrecisionTouchpadConfiguratorV2\settings.json`.
+
+
+## Dev note
+
+This tool is almost completely vibe-coded (using agy) because i kept touching the top edges of my touchpad with my thumb XD. 
+
+## Contributing & Feedback
+
+Found a bug, have a feature idea, or want to suggest an improvement? Feel free to open an **Issue** or submit a **Pull Request**—all feedback and contributions are welcome!
