@@ -1,0 +1,36 @@
+# Build & Publish Outputs
+bin/
+obj/
+dist/
+build/
+publish/
+out/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.nupkg
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+
+# Python / PyInstaller (if tooling scripts are added)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment & AI Agent Directories
+.env
+.env.*
+.gemini/
+.antigravity/
+*.log

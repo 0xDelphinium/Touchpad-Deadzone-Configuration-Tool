@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Touchpad Deadzone Configuration Tool</AssemblyName>
+    <AssemblyTitle>Touchpad Deadzone Configuration Tool</AssemblyTitle>
+    <Title>Touchpad Deadzone Configuration Tool</Title>
+    <Product>Touchpad Deadzone Configuration Tool</Product>
+    <Description>Touchpad Deadzone Configuration Tool</Description>
+    <Version>2.0.0</Version>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Tests\**;dist\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\*.ttf" />
+    <Resource Include="app.ico" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+﻿<Application x:Class="PrecisionTouchpadConfigurator.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <Style TargetType="TextBlock">
+                <Setter Property="Foreground" Value="#F1F5F9" />
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
